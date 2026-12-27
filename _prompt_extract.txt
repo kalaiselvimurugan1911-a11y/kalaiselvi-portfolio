@@ -1,0 +1,570 @@
+<timestamp>Sunday, Dec 27, 2026, 10:20 AM (UTC+5:30)</timestamp>
+<user_query>
+RESUME.pdf# MASTER PROMPT — ADVANCED DATA ANALYTICS PORTFOLIO
+
+Act as a senior frontend engineer, UI/UX designer, data analytics portfolio architect, and full-stack developer.
+
+Build a complete, polished, production-quality personal portfolio website for **Kalaiselvi M.**, an Information Technology student at Thiagarajar College of Engineering, Madurai, Tamil Nadu, India, targeting Data Analyst and Business Intelligence internship opportunities.
+
+## 1. FIRST: INSPECT MY ACTUAL PROFILE AND PROJECTS
+
+My GitHub profile:
+https://github.com/kalaiselvimurugan1911-a11y
+
+Reference portfolio:
+https://nithyagomathi17.github.io/#about
+
+Before writing code:
+
+1. Inspect my public GitHub profile and available repositories using GitHub pages or the public GitHub API.
+2. Inspect each repository's README, file structure, technologies, screenshots, and available application entry points.
+3. Prioritize these repositories:
+   - life-skills-game
+   - carebot-triage
+   - MatrixColorAnalysis
+   - Student-Management-System-OOPS-DS
+   - brain-tumor-detection-ui
+   - smart-waste-monitoring-system
+4. Also look for other relevant repositories, especially analytics, dashboards, Python, SQL, and machine learning projects.
+5. Identify which projects are complete, partially implemented, experimental, or only source-code demonstrations.
+6. Inspect the existing working directory before creating or replacing files.
+7. Do not assume that a repository contains a feature just because its name suggests it.
+8. If a repository cannot be accessed, continue with the other available repositories and clearly document the limitation.
+
+Do not stop after giving me a plan. Implement the complete website in the current workspace.
+
+## 2. MY PROFESSIONAL IDENTITY
+
+Display name: Kalaiselvi M.
+
+Education: B.Tech Information Technology, Thiagarajar College of Engineering, Madurai.
+
+Expected graduation: 2028.
+
+Professional headline:
+"Aspiring Data Analyst | Power BI | SQL | Python | Turning Data into Insights"
+
+About section:
+"I am an Information Technology student at Thiagarajar College of Engineering, interested in transforming raw data into meaningful insights and building practical technology solutions. I am developing my skills in data analytics, SQL, Python, Power BI, and data visualization while exploring machine learning and interactive applications. I enjoy learning by building projects and presenting technical work in a clear, practical way."
+
+Primary career direction: Data Analytics and Business Intelligence.
+
+Secondary interests: Machine Learning, NLP, IoT, and web development.
+
+Location: Madurai, Tamil Nadu, India.
+
+GitHub: https://github.com/kalaiselvimurugan1911-a11y
+
+LinkedIn: https://linkedin.com/in/kalaiselvi-murugan-a3a264348
+
+Email: kalaiselvim@student.tce.edu
+
+Use my uploaded resume as the source for education, internship, certifications, and achievements. Resolve conflicting resume values by prioritizing the most recent verified information. If a value cannot be verified, omit it rather than guessing.
+
+Do not display my date of birth, home address, family details, roll number, or other unnecessary personal information.
+
+Do not invent employment history, client projects, published papers, certifications, performance improvements, GitHub statistics, or achievements.
+
+## 3. DESIGN DIRECTION
+
+Create a distinctive portfolio inspired by the reference website, but do not clone its layout or copy its content.
+
+Visual style:
+- Premium dark navy background.
+- Deep blue panels and subtle red accents.
+- White primary text and muted gray secondary text.
+- Professional data-analytics aesthetic.
+- Elegant typography, generous spacing, clean alignment.
+- Subtle grid backgrounds and restrained glow effects.
+- Smooth entrance animations and hover interactions.
+- Attractive charts, dashboard previews, and project screenshots.
+- Consistent rounded corners and shadows.
+- Responsive layouts for desktop, tablet, and mobile.
+
+Suggested colors:
+- Main background: #080D18
+- Secondary background: #0E1728
+- Card background: #121E32
+- Primary accent: #F04452
+- Secondary accent: #4DA3FF
+- Primary text: #F5F7FB
+- Secondary text: #A6B1C2
+
+Use a modern, readable font such as Inter.
+
+Avoid excessive neon, too many gradients, huge empty areas, generic templates, unnecessary emojis, and excessive animations.
+
+The final design must look like a real analyst's portfolio rather than an AI-generated landing page.
+
+## 4. TECHNOLOGY STACK
+
+Use:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion or Motion for React
+- Recharts for interactive charts
+- Lucide React for icons
+- React Router if separate routes are needed
+
+Choose compatible stable package versions and configure them correctly.
+
+Use reusable components, typed project data, a consistent design system, clean folder organization, and maintainable code.
+
+Do not add a backend unless a project genuinely needs one.
+
+Do not use a database password, API secret, or private credential in frontend code.
+
+## 5. WEBSITE STRUCTURE
+
+Build these sections:
+
+### A. Sticky navigation
+
+- Personal wordmark: KALAISELVl.M (use the correct spelling KALAISELVI.M).
+- About
+- Projects
+- Skills
+- Experience
+- Education
+- Contact
+- Resume button
+- Mobile navigation menu
+- Active-section indicator
+- Smooth scrolling
+
+### B. Hero section
+
+Use a two-column layout on desktop.
+
+Left side:
+- Small status label: "IT STUDENT · ASPIRING DATA ANALYST"
+- Large headline: "Turning Data Into Decisions."
+- Short professional introduction.
+- Primary CTA: Explore My Projects.
+- Secondary CTA: Download Resume.
+- GitHub and LinkedIn icon links.
+
+Right side:
+- An elegant analytics-themed visual with dashboard cards, a small chart, data points, or an abstract data visualization.
+- Avoid fake profile photographs.
+- If a real professional photo is available among supplied assets, use it only if appropriate.
+
+Include a subtle animated scroll indicator.
+
+### C. Professional overview
+
+Show a concise introduction explaining my interests in analytics, data cleaning, SQL, visualization, and applied machine learning.
+
+Create small information cards for:
+- Education
+- Primary career focus
+- Core tools
+- Current learning direction
+
+Do not invent numeric achievement statistics.
+
+### D. Projects section
+
+Build a searchable, filterable project gallery with categories:
+
+1. Data Analytics & BI
+2. Python & SQL
+3. AI / Machine Learning
+4. NLP & AI Applications
+5. IoT & Smart Systems
+6. Web Development
+7. Java & OOP
+
+Include:
+- All Projects filter
+- Category filters
+- Search by project name or technology
+- Featured project layout
+- Technology badges
+- GitHub source button
+- Live Demo button when a genuine demo exists
+- View Case Study button
+- Responsive project cards
+- Loading, empty, and error states where relevant
+
+Do not fabricate project URLs.
+
+Create a typed project configuration file so projects can be maintained without editing the UI components.
+
+For each inspected repository, derive:
+- Actual project name
+- Problem being addressed
+- Project purpose
+- Implemented features
+- Technologies confirmed by the code
+- Repository URL
+- Availability of a runnable demo
+- Known limitations
+
+Clearly distinguish completed projects from prototypes and planned projects.
+
+### E. Featured project: Zomato Restaurant Analytics
+
+Use this as my main Data Analytics case study because I am currently building this project.
+
+Project description:
+"An end-to-end restaurant analytics project exploring restaurant ratings, votes, cuisines, approximate cost for two, locations, and online-order availability."
+
+Known project details:
+- Dataset: 51,717 restaurant records.
+- Source data contains 17 columns.
+- Python for data inspection and cleaning.
+- MySQL database: zomato_analysis.
+- Table: zomato_restaurants.
+- Power BI for dashboard development.
+- Main fields include restaurant name, rating, votes, location, cuisines, approximate cost for two, and online-order availability.
+
+Create a dedicated case-study page with:
+1. Business problem.
+2. Dataset overview.
+3. Data cleaning workflow.
+4. Python preprocessing.
+5. MySQL data storage and SQL analysis.
+6. Power BI visualization workflow.
+7. Interactive dashboard.
+8. Insights and business recommendations.
+9. Project architecture.
+10. Repository and source-code links.
+
+Only display verified analytical findings. Do not invent additional results.
+
+If the actual cleaned CSV is available locally, inspect it and build a working browser dashboard using an appropriately sized dataset.
+
+If the dataset is too large, create a reproducible preprocessing or aggregation script that generates a compact dashboard dataset.
+
+The browser dashboard should have:
+- KPI cards for restaurant count, average rating, average cost, and total votes.
+- Rating distribution chart.
+- Restaurant count by location.
+- Online versus offline ordering chart.
+- Cost distribution.
+- Cuisine analysis.
+- Location and rating filters.
+- Restaurant detail table.
+- Reset filters control.
+- Responsive layout.
+- Useful tooltips.
+
+Calculate all metrics from the available dataset. If the real dataset is unavailable, use clearly labeled illustrative demo data rather than presenting invented values as actual findings.
+
+Provide CSV download for the currently filtered dataset if practical.
+
+Do not require a publicly exposed MySQL server to run the browser dashboard.
+
+### F. Additional analytics case studies
+
+Look for existing analytics projects in my GitHub repositories.
+
+If there are no completed Sales, HR, or Student Analytics dashboards, do not claim that I have built them.
+
+You may add an optional "Practice Lab" section with clearly labeled interactive sample dashboards to demonstrate analytics skills.
+
+Keep practice projects separate from completed portfolio projects.
+
+Potential practice dashboards:
+- Sales Performance
+- HR Analytics
+- Student Performance
+
+Use realistic, clearly labeled sample datasets and working filters. Do not present sample findings as client results or real business outcomes.
+
+### G. Runnable project demonstrations
+
+My goal is for visitors to interact with projects directly on the portfolio website.
+
+Inspect each repository and choose the safest feasible integration method.
+
+For frontend applications:
+- Run or adapt the existing frontend where appropriate.
+- Prefer a dedicated route or isolated project demo.
+- Preserve existing source code and attribution.
+- Keep styles isolated so embedded projects do not break the portfolio.
+- Do not blindly copy every repository into the main application.
+
+For Python applications:
+- Determine whether a browser-compatible implementation is feasible.
+- Use a separate hosted application or backend only when necessary.
+- Provide a working local demo if it can be implemented without compromising the existing project.
+
+For Java applications:
+- Provide a browser-based demonstration of the same underlying concepts when feasible.
+- Clearly identify it as a web demonstration rather than the original Java executable.
+
+For IoT applications:
+- Show live hardware data only when a real integration is configured.
+- Otherwise provide an interactive simulation labeled "Simulation".
+
+For machine learning applications:
+- Only claim real predictions when the actual model and inference pipeline are available.
+- Do not present random predictions as genuine ML output.
+
+For Power BI:
+- Support embedding a published report through a configurable report URL.
+- If no published report exists, use the working browser dashboard instead.
+
+Every project must display its correct status:
+- Live Demo
+- Local Demo
+- Source Code
+- Prototype
+- Planned
+
+Never display a fake Live Demo button.
+
+If a project cannot run inside the portfolio, explain why and provide its GitHub source link.
+
+### H. AI / ML and IoT projects
+
+Inspect and organize:
+- CareBot Triage
+- Brain Tumor Detection UI
+- Smart Waste Monitoring System
+- Any other relevant repositories discovered.
+
+Create a project case-study page for each suitable repository.
+
+Include the actual workflow, technologies, features, and limitations from its source code.
+
+For CareBot, do not present the application as a replacement for a medical professional.
+
+For Brain Tumor Detection, distinguish the interface prototype from a validated diagnostic model.
+
+For Smart Waste Monitoring, distinguish simulated sensor values from real hardware readings.
+
+### I. Skills section
+
+Create categorized skills using the evidence in my resume and repositories.
+
+Data analytics:
+- SQL / MySQL
+- Python
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- Power BI, if demonstrated in my current project
+
+Programming:
+- Python
+- Java
+- C
+- JavaScript
+
+AI / ML:
+- Machine Learning
+- NLP
+- Scikit-learn, if confirmed by project evidence
+
+Tools:
+- Git
+- GitHub
+- VS Code
+- Google Colab
+- MySQL Workbench
+
+Web:
+- HTML
+- CSS
+- JavaScript
+- Flask, if supported by my actual work
+
+Do not add a technology simply because it is popular. Separate verified skills from currently learning skills.
+
+Avoid fake skill percentages such as "Python 95%" or "SQL 90%".
+
+Use grouped icons, technology labels, and short practical descriptions.
+
+### J. Experience
+
+Include the verified experience from my latest resume:
+
+Marlion Technologies — Summer Intern, Full Stack Development — June 2026, approximately two weeks.
+
+Include the verified TCE InLab Machine Learning internship, approximately three weeks, if consistent with the latest resume.
+
+Keep each role's dates and responsibilities accurate.
+
+Do not invent additional companies, roles, or work experience.
+
+### K. Education and certifications
+
+Education:
+- B.Tech Information Technology
+- Thiagarajar College of Engineering, Madurai
+- Expected graduation: 2028
+
+Use verified academic details from the latest resume.
+
+Display only certifications supported by my resume, such as:
+- LangAIthon — Natural Language Processing
+- Human Computer Interaction — NPTEL
+- C Programming — SkillRack
+- Cloud Infrastructure — Microsoft Azure
+- Machine Learning — IBM
+- Database Management Systems — Infosys
+- Infosys Programming Certification
+
+Use accurate names and dates if available. Do not invent credential IDs or certificate verification links.
+
+### L. GitHub integration
+
+Create a GitHub profile card linked to:
+https://github.com/kalaiselvimurugan1911-a11y
+
+If appropriate, use GitHub's public REST API to fetch public repository metadata.
+
+Requirements:
+- Handle API rate limits and network failures gracefully.
+- Cache fetched data when practical.
+- Never expose a personal access token.
+- Do not make the entire portfolio depend on the GitHub API.
+- Use a local project configuration as a fallback.
+- Link repository names to their real GitHub URLs.
+- Use real repository counts or statistics only when fetched successfully.
+
+### M. Contact section
+
+Include:
+- Email link using mailto.
+- LinkedIn link.
+- GitHub link.
+- A professional contact CTA.
+- A copy-email interaction if useful.
+
+Do not add a nonfunctional contact form.
+
+If a backend email service is not configured, use a simple email link instead.
+
+### N. Resume download
+
+Use a resume file provided in the workspace only after identifying which version is the latest appropriate resume.
+
+Store the chosen PDF under public/assets/resume.pdf.
+
+Make the Download Resume button download that actual file.
+
+If no valid resume file is available, display a clear configuration message during development instead of linking to a nonexistent file.
+
+### O. Footer
+
+Include:
+- Kalaiselvi M.
+- Data Analytics Portfolio
+- GitHub and LinkedIn links
+- Current year generated dynamically
+- Back-to-top button
+
+## 6. ADVANCED FEATURES
+
+Implement these where they improve usability:
+
+- Dark theme by default.
+- Optional light/dark theme toggle.
+- Responsive navigation.
+- Scroll progress indicator.
+- Smooth section navigation.
+- Project filtering and search.
+- Project detail pages.
+- Interactive analytics dashboard.
+- Chart tooltips.
+- Filter reset.
+- Keyboard-accessible controls.
+- Reduced-motion support.
+- Accessible color contrast.
+- Custom 404 page if routing is used.
+- SEO title, description, favicon, and social preview metadata.
+- Good loading and error states.
+- Proper page titles and semantic HTML.
+
+Do not overload the website with effects that slow it down.
+
+## 7. RECOMMENDED FILE STRUCTURE
+
+Organize the application cleanly, for example:
+
+src/
+  components/
+  sections/
+  pages/
+  data/
+    projects.ts
+    skills.ts
+    certifications.ts
+  hooks/
+  lib/
+  styles/
+  types/
+
+public/
+  assets/
+  images/
+  resume.pdf
+
+Create additional folders when the actual project architecture requires them.
+
+Keep project descriptions and repository links in data files rather than hardcoding them repeatedly inside components.
+
+## 8. ENGINEERING REQUIREMENTS
+
+- Inspect existing files before making changes.
+- Build the complete application, not just a mockup.
+- Use TypeScript types.
+- Avoid duplicated components.
+- Keep components reasonably small and reusable.
+- Ensure every button and link performs its advertised action.
+- Avoid broken image paths.
+- Use local assets or reliable assets with sensible fallbacks.
+- Do not use placeholder "#" links for real actions.
+- Do not expose credentials or private environment variables.
+- Keep the portfolio usable if GitHub is temporarily unavailable.
+- Do not overwrite my existing project repositories.
+- Do not delete source files or datasets.
+- Avoid loading a huge CSV directly into the initial page.
+- Keep performance suitable for a student laptop.
+
+## 9. TESTING AND DEPLOYMENT
+
+After implementation:
+
+1. Install the necessary dependencies.
+2. Run the development server.
+3. Check for TypeScript errors.
+4. Run the production build.
+5. Fix compilation errors.
+6. Test navigation, project filters, charts, downloads, responsive layout, and external links.
+7. Check the browser console for errors.
+8. Test project demos with the available data.
+9. Verify that every claimed live demo actually works.
+10. Create a complete README with setup and deployment instructions.
+
+Prepare the application for GitHub Pages deployment if it is compatible with the chosen routing and build setup.
+
+Provide an alternative deployment configuration for Vercel if a project needs server-side functionality.
+
+Do not claim the website has been deployed unless deployment has actually succeeded.
+
+## 10. FINAL ACCEPTANCE CRITERIA
+
+The finished website must:
+- Look premium and professional.
+- Position Data Analytics as my primary career direction.
+- Use my actual education, experience, skills, and GitHub projects.
+- Separate analytics, AI/ML, IoT, web, and Java projects.
+- Include a working Zomato Analytics dashboard when data is available.
+- Provide real repository links.
+- Provide working demos where technically feasible.
+- Avoid invented achievements and fabricated results.
+- Work on desktop, tablet, and mobile.
+- Build successfully.
+- Include clear local-run and deployment instructions.
+
+Start by inspecting the existing workspace and GitHub repositories. Then implement the complete website, run the checks, and summarize the files created, features completed, any limitations, and the exact command I should use to run it locally.
+
+Do not stop at planning. Build, test, and fix the application.  crete website this  dise folder premium la venta
+</user_query>

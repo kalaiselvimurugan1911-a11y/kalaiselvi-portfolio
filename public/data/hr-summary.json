@@ -1,0 +1,130 @@
+{
+  "source": "https://github.com/kalaiselvimurugan1911-a11y/HR-analytics-dashboard",
+  "datasetFile": "HR_Analytics.csv",
+  "recordCount": 1480,
+  "attritionCount": 241,
+  "activeCount": 1239,
+  "attritionRate": 16.28,
+  "averageAge": 36.94,
+  "averageExperience": 11.28,
+  "averageMonthlyIncome": 49511.32,
+  "byDepartment": [
+    {
+      "department": "Administration",
+      "employees": 425,
+      "attrition": 88,
+      "attritionRate": 20.71
+    },
+    {
+      "department": "Finance",
+      "employees": 24,
+      "attrition": 3,
+      "attritionRate": 12.5
+    },
+    {
+      "department": "Human Resources",
+      "employees": 41,
+      "attrition": 11,
+      "attritionRate": 26.83
+    },
+    {
+      "department": "IT",
+      "employees": 169,
+      "attrition": 30,
+      "attritionRate": 17.75
+    },
+    {
+      "department": "Marketing",
+      "employees": 67,
+      "attrition": 10,
+      "attritionRate": 14.93
+    },
+    {
+      "department": "Operations",
+      "employees": 540,
+      "attrition": 45,
+      "attritionRate": 8.33
+    },
+    {
+      "department": "Sales",
+      "employees": 214,
+      "attrition": 54,
+      "attritionRate": 25.23
+    }
+  ],
+  "byAgeGroup": [
+    {
+      "ageGroup": "18-25",
+      "employees": 123
+    },
+    {
+      "ageGroup": "26-35",
+      "employees": 611
+    },
+    {
+      "ageGroup": "36-45",
+      "employees": 471
+    },
+    {
+      "ageGroup": "46-55",
+      "employees": 228
+    },
+    {
+      "ageGroup": "55+",
+      "employees": 47
+    }
+  ],
+  "byOvertime": [
+    {
+      "overtime": "No",
+      "employees": 1060,
+      "attrition": 110,
+      "attritionRate": 10.38
+    },
+    {
+      "overtime": "Yes",
+      "employees": 420,
+      "attrition": 131,
+      "attritionRate": 31.19
+    }
+  ],
+  "byRole": [
+    {
+      "role": "Sales Executive",
+      "employees": 329
+    },
+    {
+      "role": "Research Scientist",
+      "employees": 293
+    },
+    {
+      "role": "Laboratory Technician",
+      "employees": 259
+    },
+    {
+      "role": "Manufacturing Director",
+      "employees": 146
+    },
+    {
+      "role": "Healthcare Representative",
+      "employees": 133
+    },
+    {
+      "role": "Manager",
+      "employees": 102
+    },
+    {
+      "role": "Sales Representative",
+      "employees": 84
+    },
+    {
+      "role": "Research Director",
+      "employees": 80
+    },
+    {
+      "role": "Human Resources",
+      "employees": 54
+    }
+  ],
+  "note": "Aggregated from the public CSV in the HR-analytics-dashboard repository. These figures are calculated here and are not an export of the Power BI report."
+}
